@@ -1,0 +1,15 @@
+### create data record 
+POST http://localhost:3000/data
+Content-Type: application/json
+
+{
+  "heart": 10,
+  "spo2": 98
+}
+
+### get all stored data records
+GET http://localhost:3000/data
+
+
+### delete all stored data records
+DELETE http://localhost:3000/data
